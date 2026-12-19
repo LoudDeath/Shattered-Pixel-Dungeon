@@ -1,0 +1,14 @@
+Shattered Pixel Dungeon 4.0.3 (932) - VK Play client, Windows x64, RC4
+Modified build, 2026-12-19. This edition adds VK Play achievements, separate profiles and animated recommendations. It includes local gameplay changes such as the Afterlife hub.
+VK Play GMRID 53092, GCID 0.2049204, emulation App ID 2049204.
+Pixel Dungeon Copyright (C) 2012-2015 Oleg Dolya
+Shattered Pixel Dungeon Copyright (C) 2014-2026 Evan Debenham
+Game source and changes under GPL v3 or later. See LICENSE.txt.
+Upstream https://github.com/00-Evan/shattered-pixel-dungeon
+The corresponding modified source archive is supplied separately with this candidate.
+Bundled Java runtime (Eclipse Temurin 17) notices are under runtime/legal.
+JNA 5.6.0 is used under Apache 2.0. See jna-notices.
+See Software-OpenGL-NOTICE.txt for the bundled Windows renderer.
+The game uses libGDX, LWJGL 3, FreeType, OpenAL and their dependencies.
+VK Play Steam emulation library 08.97.99.70 Release x64 is supplied by VK Play under its own terms.
+https://static.gc.vkplay.ru/guptools/steam_api_dlls.7z
